@@ -1,0 +1,68 @@
+Build a stunning, professional, futuristic gaming website named KD GAMING.
+
+MOST IMPORTANT REQUIREMENT:
+Create a game library containing EXACTLY 100 DIFFERENT REAL VIDEO GAMES and EXACTLY 100 DIFFERENT GAME-SPECIFIC IMAGES.
+
+100 GAMES = 100 UNIQUE IMAGES.
+Every game MUST have its own correct, matching cover image or official promotional artwork. For example, Minecraft must show Minecraft artwork, GTA V must show GTA V artwork, Free Fire must show Free Fire artwork, and Fortnite must show Fortnite artwork. Never use unrelated images, duplicate images, generic gaming backgrounds, or the same image for multiple games.
+
+GAME LIBRARY:
+Include exactly 100 real and recognizable games. Include popular titles across Action, Adventure, Racing, Shooting, Sports, RPG, Horror, Survival, Strategy, Open World and Battle Royale categories. Examples include GTA V, Minecraft, Free Fire, PUBG, Fortnite, Call of Duty, Red Dead Redemption 2, Cyberpunk 2077, Forza Horizon 5, Elden Ring, God of War, Resident Evil 4, Valorant, Apex Legends, Roblox, The Witcher 3, Need for Speed Heat and many more. Complete the collection to exactly 100 unique titles.
+
+FOR EVERY ONE OF THE 100 GAMES DISPLAY:
+1. Its own unique matching game cover image.
+2. Correct game name.
+3. Accurate short description.
+4. Genuine genre/category.
+5. Rating out of 10.
+6. Release year.
+7. Supported platforms.
+8. View Details button.
+
+IMAGE REQUIREMENTS:
+Use 100 different high-quality images related to the exact games. Use official promotional artwork, game covers or legally usable gaming artwork from reliable image sources. Images must load correctly, have suitable aspect ratios, look sharp on 4K displays and be optimized for fast loading. Do not generate fake game artwork that misrepresents a real game. Do not repeat any image. If an image cannot load, show a game-specific fallback rather than another game's image.
+
+PAGES:
+- Home
+- All 100 Games
+- Action Games
+- Adventure Games
+- Racing Games
+- Shooting Games
+- Sports Games
+- RPG Games
+- Horror Games
+- Survival Games
+- Top Rated Games
+- Trending Games
+- Upcoming Games
+- Game Details
+- Gaming News
+- About Us
+- Contact Us
+
+FUNCTIONAL FEATURES:
+- Search all 100 games by name.
+- Filter by game category.
+- Sort by highest rating, lowest rating, A-Z and release year.
+- Pagination with 20 games per page.
+- Individual game details pages.
+- Related games recommendations.
+- Responsive navigation and footer.
+
+DESIGN:
+Create an ultra-premium AAA gaming aesthetic with a pure black background, neon purple, electric blue and red accents, glassmorphism, glowing borders, cinematic hero banners, smooth page transitions, 3D hover effects, animated particles, parallax scrolling, animated game cards and beautiful loading animations.
+
+HOMEPAGE:
+Create a cinematic full-screen gaming hero section with KD GAMING branding, animated headline, featured game artwork, Explore Games button, Trending Games, Top Rated Games, Latest Releases and category sections.
+
+RESPONSIVE DESIGN:
+Make the entire website look beautiful on desktop PCs, laptops, tablets and mobile phones. Use a proper mobile navigation menu and responsive game grids.
+
+TECHNOLOGY:
+Use React, TypeScript, Tailwind CSS and Framer Motion. Organize the 100 games in a structured data file with a separate image URL for every game. Ensure all links, buttons, search, filters, navigation and detail pages work correctly.
+
+FINAL QUALITY CHECK:
+Before finishing, verify that there are exactly 100 unique game titles and 100 unique matching image URLs. Check that every image corresponds to its correct game and loads successfully. Do not leave placeholder images, duplicate images, empty game cards or unfinished pages.
+
+The final website must look like a world-class professional gaming platform called KD GAMING.
